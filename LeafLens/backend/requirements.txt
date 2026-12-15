@@ -1,0 +1,14 @@
+# Pinned runtime and test dependencies for LeafLens.
+# Install PyTorch CPU wheels first if needed:
+#   pip install torch==2.15.0+cpu torchvision==0.29.2+cpu --index-url https://download.pytorch.org/whl/cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+fastapi==0.168.0
+httpx==0.29.0
+numpy==2.5.4
+pillow==13.0.0
+pydantic==2.14.4
+pytest==9.2.0
+python-multipart==0.0.34
+torch==2.15.0+cpu
+torchvision==0.29.2+cpu
+uvicorn==0.57.0

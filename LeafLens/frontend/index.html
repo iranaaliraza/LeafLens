@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LeafLens — Leaf Disease Screening</title>
+  <meta name="description" content="Field leaf disease screening tool for growers and agronomists.">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="masthead">
+      <div class="masthead-brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="32" height="32" fill="none" aria-hidden="true">
+          <circle cx="14" cy="14" r="9.5" stroke="#17231C" stroke-width="2.2" fill="#F8F9F5"/>
+          <path d="M10.5 18.5C11 13.5 14 10 18.5 9.5C18 14 15 17.5 10.5 18.5Z" fill="#2F5D3A" fill-opacity="0.18" stroke="#2F5D3A" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M10.5 18.5L18.5 9.5" stroke="#2F5D3A" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M13 16L12.2 13.4M15.4 13.4L17.6 14.2" stroke="#2F5D3A" stroke-width="1.35" stroke-linecap="round"/>
+          <path d="M21 21L27 27" stroke="#17231C" stroke-width="2.8" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <h1 class="brand-title">LeafLens</h1>
+          <p class="brand-subtitle">Plant clinic specimen screening</p>
+        </div>
+      </div>
+
+      <div class="status-cluster">
+        <div class="instrument-status" id="instrument-status" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="instrument-status-text">Checking model…</span>
+        </div>
+        <div class="instrument-status" id="ollama-status" role="status" aria-live="polite">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="ollama-status-text">Checking advice…</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="clinic-grid">
+      <!-- Left: Large Specimen Area -->
+      <section class="specimen-panel" aria-labelledby="specimen-heading">
+        <div class="panel-header">
+          <div class="panel-label-group">
+            <span class="field-tag">01</span>
+            <h2 id="specimen-heading" class="panel-title">Leaf Specimen</h2>
+          </div>
+          <span class="spec-meta" id="specimen-meta">JPG, PNG, WEBP, BMP · Max 10 MB</span>
+        </div>
+
+        <div class="specimen-stage" id="dropzone">
+          <!-- Hidden file inputs -->
+          <input
+            type="file"
+            id="file-input"
+            class="sr-only"
+            accept=".jpg,.jpeg,.png,.webp,.bmp,image/jpeg,image/png,image/webp,image/bmp"
+          >
+          <!-- Empty upload state -->
+          <div class="empty-stage" id="empty-stage">
+            <div class="reticle-frame" aria-hidden="true">
+              <svg viewBox="0 0 48 48" width="44" height="44" fill="none">
+                <path d="M14 34C15 21 22 14 34 13C33 25 26 32 14 34Z" stroke="#2F5D3A" stroke-width="1.75" stroke-linejoin="round"/>
+                <path d="M14 34L34 13" stroke="#2F5D3A" stroke-width="1.5" stroke-linecap="round"/>
+                <path d="M20 28L18 22M24.5 23.5L23 18.5M24.5 23.5L29.5 25M20 28L25.5 29.5" stroke="#2F5D3A" stroke-width="1.35" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <p class="stage-heading">Drop a leaf photo here</p>
+            <p class="stage-guidance">
+              Photograph one leaf up close in even daylight on a plain surface.
+            </p>
+            <div class="stage-actions">
+              <button type="button" class="btn btn-primary" id="choose-file-btn">
+                Choose photo
+              </button>
+              <button type="button" class="btn btn-secondary" id="camera-btn">
+                Use camera
+              </button>
+            </div>
+          </div>
+
+          <!-- Preview state -->
+          <div class="preview-stage" id="preview-stage" hidden>
+            <div class="preview-frame">
+              <img id="specimen-preview" alt="Uploaded leaf specimen preview">
+            </div>
+            <div class="specimen-toolbar">
+              <div class="file-details">
+                <span class="file-name" id="file-name">—</span>
+                <span class="file-size" id="file-size">—</span>
+              </div>
+              <div class="toolbar-actions">
+                <button type="button" class="btn btn-secondary btn-sm" id="replace-btn">
+                  Replace
+                </button>
+                <button type="button" class="btn btn-secondary btn-sm" id="camera-replace-btn">
+                  Retake
+                </button>
+                <button type="button" class="btn btn-ghost btn-sm" id="remove-btn">
+                  Remove
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <p class="field-hint">
+          Avoid harsh shadows, wet glare, or several overlapping leaves in one frame.
+        </p>
+      </section>
+
+      <dialog class="camera-dialog" id="camera-dialog" aria-labelledby="camera-dialog-title">
+        <div class="camera-dialog-header">
+          <div>
+            <h2 class="camera-dialog-title" id="camera-dialog-title">Capture leaf photo</h2>
+            <p class="camera-dialog-copy">Position one leaf in the frame, then take a photo.</p>
+          </div>
+          <button type="button" class="btn btn-ghost btn-sm" id="camera-close-btn" aria-label="Close camera">Close</button>
+        </div>
+        <div class="camera-preview">
+          <video id="camera-video" autoplay playsinline muted aria-label="Live camera preview"></video>
+        </div>
+        <p class="camera-error" id="camera-error" role="alert" hidden></p>
+        <div class="camera-dialog-actions">
+          <button type="button" class="btn btn-secondary" id="camera-file-btn">Choose photo instead</button>
+          <div class="camera-dialog-primary-actions">
+            <button type="button" class="btn btn-secondary" id="camera-cancel-btn">Cancel</button>
+            <button type="button" class="btn btn-primary" id="camera-capture-btn" disabled>Start camera…</button>
+          </div>
+        </div>
+      </dialog>
+
+      <!-- Right: Narrow Diagnostic Record Panel -->
+      <aside class="record-panel" aria-labelledby="record-heading" aria-live="polite">
+        <div class="panel-header">
+          <div class="panel-label-group">
+            <span class="field-tag">02</span>
+            <h2 id="record-heading" class="panel-title">Diagnostic Label</h2>
+          </div>
+          <span class="spec-meta" id="threshold-meta">Threshold —</span>
+        </div>
+
+        <div class="record-body">
+          <!-- Setup error state (when model is missing or failed to load) -->
+          <div class="notice notice-error" id="setup-error-box" hidden>
+            <p class="notice-title">Model unavailable</p>
+            <p class="notice-text" id="setup-error-message">
+              The screening model is not loaded.
+            </p>
+          </div>
+
+          <!-- Upload / API request error state -->
+          <div class="notice notice-error" id="request-error-box" hidden>
+            <p class="notice-title">Could not screen photo</p>
+            <p class="notice-text" id="request-error-message"></p>
+            <button type="button" class="btn btn-secondary btn-sm notice-action" id="retry-btn" hidden>
+              Try again
+            </button>
+          </div>
+
+          <!-- Idle / awaiting specimen state -->
+          <div class="record-idle" id="record-idle">
+            <p class="idle-title">Awaiting specimen</p>
+            <p class="idle-copy">
+              Upload or take a photo of a single leaf to record the closest matching crop condition and two next likely matches.
+            </p>
+            <dl class="spec-list">
+              <div class="spec-row">
+                <dt>Accepted formats</dt>
+                <dd>JPG, PNG, WEBP, BMP</dd>
+              </div>
+              <div class="spec-row">
+                <dt>File limit</dt>
+                <dd>10 MB max</dd>
+              </div>
+              <div class="spec-row">
+                <dt>Covered classes</dt>
+                <dd id="classes-count-value">—</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Honest loading state (no fake progress bar) -->
+          <div class="record-loading" id="record-loading" hidden>
+            <div class="spinner" aria-hidden="true"></div>
+            <p class="loading-title">Examining specimen…</p>
+            <p class="loading-copy">Checking leaf color, spots, and texture against trained classes.</p>
+          </div>
+
+          <!-- Diagnostic Result Label -->
+          <div class="record-result" id="record-result" hidden>
+            <div class="result-badge-row">
+              <span class="status-pill" id="confidence-status-pill">Primary match</span>
+              <span class="confidence-figure" id="primary-confidence">—</span>
+            </div>
+
+            <div class="primary-diagnosis">
+              <p class="crop-label" id="primary-crop">—</p>
+              <h3 class="condition-heading" id="primary-condition">—</h3>
+              <p class="raw-label" id="primary-raw-label"></p>
+            </div>
+
+            <div class="confidence-meter" aria-hidden="true">
+              <div class="confidence-fill" id="primary-bar"></div>
+            </div>
+
+            <!-- Low-confidence warning -->
+            <div class="notice notice-uncertain" id="uncertain-box" hidden>
+              <p class="notice-title">Uncertain result</p>
+              <p class="notice-text" id="uncertain-message">
+                Confidence is below the screening threshold. Take a clearer, closer photo of one leaf in even light.
+              </p>
+            </div>
+
+            <!-- Field Advice (shown immediately after disease name & confidence) -->
+            <section class="advice-section" id="advice-section" aria-labelledby="advice-heading" hidden>
+              <div class="advice-header">
+                <h4 class="section-subhead" id="advice-heading">Field Guidance</h4>
+                <span class="advice-source-note" id="advice-source-note"></span>
+              </div>
+
+              <!-- Separate loading state for advice -->
+              <div class="advice-loading" id="advice-loading" hidden>
+                <div class="spinner spinner-sm" aria-hidden="true"></div>
+                <span>Preparing field guidance…</span>
+              </div>
+
+              <!-- Advice error state (keeps classifier result visible) -->
+              <div class="notice notice-advice-error" id="advice-error-box" hidden>
+                <p class="notice-title">Guidance unavailable</p>
+                <p class="notice-text" id="advice-error-message"></p>
+                <button type="button" class="btn btn-secondary btn-sm notice-action" id="retry-advice-btn">
+                  Retry advice
+                </button>
+              </div>
+
+              <!-- Plain fallback notice when no guidance entry exists -->
+              <p class="advice-plain-note" id="advice-plain-note" hidden></p>
+
+              <!-- Structured advice sections -->
+              <div class="advice-content" id="advice-content" hidden>
+                <div class="advice-definition-block" id="advice-definition-block">
+                  <div class="advice-language-grid">
+                    <div class="advice-language">
+                      <h5 class="advice-heading-definition">What it is</h5>
+                      <p class="advice-definition" id="advice-definition"></p>
+                    </div>
+                    <div class="advice-language advice-language-urdu" id="advice-definition-urdu-wrap" hidden>
+                      <h5 class="advice-heading-definition" lang="ur" dir="rtl">یہ کیا ہے</h5>
+                      <p class="advice-definition advice-urdu" id="advice-definition-urdu" lang="ur" dir="rtl"></p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="advice-symptoms-block" id="advice-symptoms-block" hidden>
+                  <h5 class="advice-heading-symptoms">Symptoms <span lang="ur" dir="rtl">علامات</span></h5>
+                  <div class="advice-language-grid">
+                    <div class="advice-language">
+                      <ul class="symptoms-grid" id="advice-symptoms-list"></ul>
+                    </div>
+                    <div class="advice-language advice-language-urdu" id="advice-symptoms-urdu-wrap" hidden>
+                      <ul class="symptoms-grid advice-urdu-list" id="advice-symptoms-urdu-list" lang="ur" dir="rtl"></ul>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="advice-actions-row" id="advice-actions-row" hidden>
+                  <div class="advice-action-col advice-prevention-col">
+                    <h5 class="advice-heading-prevention">Prevention <span lang="ur" dir="rtl">بچاؤ</span></h5>
+                    <div class="advice-language-grid">
+                      <ul class="advice-points" id="advice-prevention-list"></ul>
+                      <div class="advice-language-urdu" id="advice-prevention-urdu-wrap" hidden>
+                        <ul class="advice-points advice-urdu-list" id="advice-prevention-urdu-list" lang="ur" dir="rtl"></ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="advice-action-col advice-treatment-col">
+                    <h5 class="advice-heading-treatment">Treatment <span lang="ur" dir="rtl">علاج</span></h5>
+                    <div class="advice-language-grid">
+                      <ul class="advice-points" id="advice-treatment-list"></ul>
+                      <div class="advice-language-urdu" id="advice-treatment-urdu-wrap" hidden>
+                        <ul class="advice-points advice-urdu-list" id="advice-treatment-urdu-list" lang="ur" dir="rtl"></ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="advice-care-block" id="advice-care-block" hidden>
+                  <h5 class="advice-heading-care">Care <span lang="ur" dir="rtl">دیکھ بھال</span></h5>
+                  <div class="advice-language-grid">
+                    <ul class="advice-points" id="advice-care-list"></ul>
+                    <div class="advice-language-urdu" id="advice-care-urdu-wrap" hidden>
+                      <ul class="advice-points advice-urdu-list" id="advice-care-urdu-list" lang="ur" dir="rtl"></ul>
+                    </div>
+                  </div>
+                </div>
+                <p class="advice-urdu-note" id="advice-urdu-note" hidden>Reviewed Urdu is not available for some advice. Please use the English text.</p>
+              </div>
+            </section>
+
+            <!-- Next two most likely classes -->
+            <div class="differential-section">
+              <h4 class="section-subhead">Next two likely classes</h4>
+              <ol class="differential-list" id="differential-list"></ol>
+            </div>
+          </div>
+        </div>
+
+        <footer class="record-footer">
+          <p class="disclaimer">
+            <strong>Screening aid only.</strong> This label is not a confirmed diagnosis. Inspect nearby plants and consult an agronomist before applying treatment.
+          </p>
+        </footer>
+      </aside>
+    </main>
+  </div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

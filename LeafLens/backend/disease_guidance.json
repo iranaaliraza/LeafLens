@@ -1,0 +1,763 @@
+{
+  "Apple___Apple_scab": {
+    "healthy": false,
+    "what_it_is": "Apple scab is a common fungal disease that survives winter on fallen apple leaves and spreads in cool spring rain.",
+    "symptoms": [
+      "Olive-green leaf spots",
+      "Velvety dark patches",
+      "Yellowing leaves",
+      "Early leaf drop",
+      "Cracked fruit scabs"
+    ],
+    "prevention": [
+      "Rake and destroy fallen apple leaves every autumn.",
+      "Prune branches yearly to improve sunlight and airflow.",
+      "Choose scab-resistant apple varieties when planting new trees."
+    ],
+    "treatment": [
+      "Pick off and discard heavily spotted young leaves.",
+      "Clear infected fallen fruit away from the orchard.",
+      "Ask a local orchard specialist about seasonal sprays."
+    ],
+    "care": [
+      "Water at the tree base instead of overhead.",
+      "Inspect young spring leaves closely after wet weather."
+    ]
+  },
+  "Apple___Black_rot": {
+    "healthy": false,
+    "what_it_is": "Black rot is a fungal infection that lives in dead apple wood and shriveled fruit left on the tree.",
+    "symptoms": [
+      "Purple leaf flecks",
+      "Frog-eye spots",
+      "Dark spot borders",
+      "Sunken bark cankers",
+      "Rotting black fruit"
+    ],
+    "prevention": [
+      "Prune out all dead branches during dry winter weather.",
+      "Remove dried mummified fruit still hanging on branches.",
+      "Keep tree canopies open for faster leaf drying."
+    ],
+    "treatment": [
+      "Cut infected limbs well below visible bark cankers.",
+      "Burn or bury pruned diseased wood off your site.",
+      "Ask a local fruit adviser about dormant care."
+    ],
+    "care": [
+      "Feed trees steadily to prevent weak stressed bark.",
+      "Keep weeds trimmed back around the trunk base."
+    ]
+  },
+  "Apple___Cedar_apple_rust": {
+    "healthy": false,
+    "what_it_is": "Cedar apple rust is a fungus that travels between cedar trees and apple leaves during warm spring rains.",
+    "symptoms": [
+      "Bright orange spots",
+      "Yellow leaf halos",
+      "Raised underside tubes",
+      "Early leaf drop"
+    ],
+    "prevention": [
+      "Plant rust-resistant apple cultivars in your orchard.",
+      "Remove nearby wild cedar galls before spring rain.",
+      "Keep good spacing between apple and cedar trees."
+    ],
+    "treatment": [
+      "Pick off early orange-spotted leaves on small trees.",
+      "Avoid pruning during wet windy spring weather.",
+      "Consult your local extension office for spray timing."
+    ],
+    "care": [
+      "Mulch around tree roots to support steady growth.",
+      "Check new spring leaves weekly after warm rains."
+    ]
+  },
+  "Apple___healthy": {
+    "healthy": true,
+    "what_it_is": "This apple leaf looks healthy with even green color and no visible fungal spots, rust, or pest feeding.",
+    "care": [
+      "Keep mulch pulled slightly away from the trunk.",
+      "Water deeply during dry spells and prune yearly."
+    ]
+  },
+  "Blueberry___healthy": {
+    "healthy": true,
+    "what_it_is": "This blueberry leaf looks healthy with clean firm foliage and no signs of blight, scorch, or nutrient burn.",
+    "care": [
+      "Maintain acidic well-drained soil with pine bark mulch.",
+      "Water consistently at the root zone in summer."
+    ]
+  },
+  "Cherry_(including_sour)___Powdery_mildew": {
+    "healthy": false,
+    "what_it_is": "Powdery mildew is a surface fungus that grows on young cherry leaves during warm days and cool humid nights.",
+    "symptoms": [
+      "White powdery coating",
+      "Curled leaf edges",
+      "Stunted shoot tips",
+      "Yellowing foliage",
+      "Distorted young leaves"
+    ],
+    "prevention": [
+      "Prune crowded inner shoots for sunlight and airflow.",
+      "Avoid heavy nitrogen fertilizer that forces soft shoots.",
+      "Clear fallen cherry leaves after autumn leaf drop."
+    ],
+    "treatment": [
+      "Trim away white-coated shoot tips early in season.",
+      "Bag and discard clipped infected shoots off site.",
+      "Ask a local orchard adviser about persistent outbreaks."
+    ],
+    "care": [
+      "Water at the root zone in morning hours.",
+      "Inspect tender new shoots weekly in humid weather."
+    ]
+  },
+  "Cherry_(including_sour)___healthy": {
+    "healthy": true,
+    "what_it_is": "This cherry leaf looks healthy with normal green tone and no powdery mildew or bacterial spotting.",
+    "care": [
+      "Water deeply at the roots during dry weather.",
+      "Prune crossing branches in dormancy for good airflow."
+    ]
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "healthy": false,
+    "what_it_is": "Gray leaf spot is a fungal disease that survives on old corn stalks and spreads upward in warm humid air.",
+    "symptoms": [
+      "Rectangular gray spots",
+      "Tan vein-bound lesions",
+      "Lower leaf blight",
+      "Dry papery leaves"
+    ],
+    "prevention": [
+      "Rotate fields out of corn for one season.",
+      "Bury or manage leftover corn stalks after harvest.",
+      "Select gray leaf spot tolerant corn hybrids locally."
+    ],
+    "treatment": [
+      "Note affected rows to plan next season rotation.",
+      "Protect nearby fields by cleaning shared farm equipment.",
+      "Ask a local agronomist before considering field sprays."
+    ],
+    "care": [
+      "Maintain balanced soil fertility to limit plant stress.",
+      "Scout lower corn leaves closely before tasseling begins."
+    ]
+  },
+  "Corn_(maize)___Common_rust_": {
+    "healthy": false,
+    "what_it_is": "Common rust is a wind-borne corn fungus that arrives during cool moist weather and forms powdery brown spores.",
+    "symptoms": [
+      "Cinnamon-brown pustules",
+      "Powdery spore bumps",
+      "Yellow leaf flecks",
+      "Both-side leaf spots"
+    ],
+    "prevention": [
+      "Choose rust-resistant corn hybrids suited to your region.",
+      "Plant early when soil warms to beat peak spores.",
+      "Keep field borders clear of dense grassy weeds."
+    ],
+    "treatment": [
+      "Leave mild lower leaf spotting alone on healthy plants.",
+      "Monitor upper leaves closely during cool damp spells.",
+      "Consult a local agronomist if upper foliage turns brown."
+    ],
+    "care": [
+      "Keep weeds controlled so leaves dry faster daily.",
+      "Supply steady nitrogen and potassium for strong stalks."
+    ]
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "healthy": false,
+    "what_it_is": "Northern leaf blight is a fungus surviving on leftover corn residue that splashes onto lower leaves in cool rain.",
+    "symptoms": [
+      "Cigar-shaped lesions",
+      "Gray-green blotches",
+      "Tan dead streaks",
+      "Lower leaf drying"
+    ],
+    "prevention": [
+      "Plant corn hybrids bred for blight resistance.",
+      "Rotate corn with soybeans or other non-host crops.",
+      "Chop or till leftover corn residue after harvest."
+    ],
+    "treatment": [
+      "Remove isolated blighted plants in small garden plots.",
+      "Clean boots and tools after walking wet rows.",
+      "Ask a local agronomist if upper ear leaves suffer."
+    ],
+    "care": [
+      "Avoid overhead watering during cool cloudy weather.",
+      "Keep balanced soil nutrients to support grain fill."
+    ]
+  },
+  "Corn_(maize)___healthy": {
+    "healthy": true,
+    "what_it_is": "This corn leaf looks healthy with uniform green color and no rust pustules or gray blight lesions.",
+    "care": [
+      "Keep rows weeded and supply balanced soil nitrogen.",
+      "Water evenly during silking and early ear fill."
+    ]
+  },
+  "Grape___Black_rot": {
+    "healthy": false,
+    "what_it_is": "Grape black rot is a fungal disease that hides in dried shriveled berries and infects warm wet vines.",
+    "symptoms": [
+      "Reddish-brown spots",
+      "Dark spot rings",
+      "Tiny black dots",
+      "Shriveled black berries"
+    ],
+    "prevention": [
+      "Remove all dried berry mummies during winter pruning.",
+      "Thin shoots so sun and wind dry leaves.",
+      "Train vines off the ground onto sturdy trellises."
+    ],
+    "treatment": [
+      "Pick off early spotted leaves and shriveled berries.",
+      "Discard removed grape debris away from the vineyard.",
+      "Ask a local grape specialist about seasonal protection."
+    ],
+    "care": [
+      "Keep weeds cleared beneath vine rows for airflow.",
+      "Water at the root line in morning hours."
+    ]
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "healthy": false,
+    "what_it_is": "Esca is a wood-decay fungal complex that enters grapevines through large pruning cuts over several growing seasons.",
+    "symptoms": [
+      "Tiger-stripe yellowing",
+      "Reddish leaf bands",
+      "Scorched leaf edges",
+      "Dark berry speckles"
+    ],
+    "prevention": [
+      "Prune grapevines only during dry winter weather.",
+      "Avoid making large flush cuts on old trunks.",
+      "Sanitize pruning shears when moving between vines."
+    ],
+    "treatment": [
+      "Mark symptomatic vines clearly during the growing season.",
+      "Cut out dead wood carefully in dry dormancy.",
+      "Consult a vineyard specialist about trunk renewal options."
+    ],
+    "care": [
+      "Water evenly to avoid drought and heat stress.",
+      "Protect large pruning wounds with clean dry pruning."
+    ]
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "healthy": false,
+    "what_it_is": "Isariopsis leaf blight is a late-season grape fungus that thrives in warm humid canopies and weakens older leaves.",
+    "symptoms": [
+      "Irregular brown spots",
+      "Reddish leaf blotches",
+      "Merging dead patches",
+      "Early leaf drop"
+    ],
+    "prevention": [
+      "Thin excess vine shoots to open canopy airflow.",
+      "Rake and clear fallen grape leaves after harvest.",
+      "Avoid crowding vines in shaded low-lying rows."
+    ],
+    "treatment": [
+      "Remove badly blighted lower leaves in small vineyards.",
+      "Dispose of fallen infected leaves away from rows.",
+      "Ask a local viticulture adviser if spreading early."
+    ],
+    "care": [
+      "Water vines at the root zone in mornings.",
+      "Keep trellis canopy neatly tied for quick drying."
+    ]
+  },
+  "Grape___healthy": {
+    "healthy": true,
+    "what_it_is": "This grape leaf looks healthy with clean green veins and no black rot spots or sunburned edges.",
+    "care": [
+      "Prune dormant canes for open sun and airflow.",
+      "Water deeply at the roots during dry spells."
+    ]
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "healthy": false,
+    "what_it_is": "Citrus greening is a serious bacterial disease spread by tiny psyllid insects that blocks sap flow in citrus trees.",
+    "symptoms": [
+      "Blotchy yellow mottling",
+      "Uneven leaf color",
+      "Stunted twig growth",
+      "Small green fruit",
+      "Twig dieback"
+    ],
+    "prevention": [
+      "Buy only certified disease-free nursery citrus trees.",
+      "Scout new flush growth regularly for psyllid insects.",
+      "Never bring unmarked citrus cuttings onto your farm."
+    ],
+    "treatment": [
+      "Report suspect citrus trees to local agricultural authorities.",
+      "Confirm infection with official lab testing before acting.",
+      "Remove confirmed trees promptly to protect neighboring orchards."
+    ],
+    "care": [
+      "Do not propagate buds or cuttings from suspect trees.",
+      "Keep young healthy citrus trees isolated and well fed."
+    ]
+  },
+  "Peach___Bacterial_spot": {
+    "healthy": false,
+    "what_it_is": "Peach bacterial spot is caused by bacteria that overwinter in twig buds and spread during windy spring rain.",
+    "symptoms": [
+      "Angular dark spots",
+      "Shot-hole leaf tears",
+      "Yellowing leaves",
+      "Early leaf drop",
+      "Sunken fruit pits"
+    ],
+    "prevention": [
+      "Plant bacterial-spot tolerant peach varieties on airy sites.",
+      "Establish windbreaks to reduce blowing rain injury.",
+      "Avoid low soggy ground with heavy spring winds."
+    ],
+    "treatment": [
+      "Prune out dark twig cankers during dry dormancy.",
+      "Remove severely affected dropped leaves under small trees.",
+      "Ask a local orchard adviser about dormant protection."
+    ],
+    "care": [
+      "Avoid excess nitrogen that creates soft tender leaves.",
+      "Water at the root zone instead of overhead."
+    ]
+  },
+  "Peach___healthy": {
+    "healthy": true,
+    "what_it_is": "This peach leaf looks healthy with smooth green foliage and no shot-hole spots or curling.",
+    "care": [
+      "Prune yearly to an open center for light.",
+      "Mulch root zones and water steadily when dry."
+    ]
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "healthy": false,
+    "what_it_is": "Bell pepper bacterial spot spreads from contaminated seed, transplants, or splashing water in warm rainy weather.",
+    "symptoms": [
+      "Water-soaked spots",
+      "Dark brown lesions",
+      "Yellowing leaves",
+      "Heavy leaf drop",
+      "Raised fruit scabs"
+    ],
+    "prevention": [
+      "Start only with certified disease-free pepper seed.",
+      "Rotate beds away from peppers and tomatoes yearly.",
+      "Mulch soil cleanly to prevent rain splash upward."
+    ],
+    "treatment": [
+      "Remove heavily spotted lower leaves while plants dry.",
+      "Pull severely infected seedlings early to spare neighbors.",
+      "Ask a local extension officer before applying sprays."
+    ],
+    "care": [
+      "Water gently at soil level in early morning.",
+      "Wash hands and tools after touching suspect plants."
+    ]
+  },
+  "Pepper,_bell___healthy": {
+    "healthy": true,
+    "what_it_is": "This bell pepper leaf looks healthy with rich green tone and no water-soaked spots or insect damage.",
+    "care": [
+      "Keep soil evenly moist with clean straw mulch.",
+      "Support heavy fruiting stems and water at roots."
+    ]
+  },
+  "Potato___Early_blight": {
+    "healthy": false,
+    "what_it_is": "Potato early blight is a soil-borne fungal disease that attacks older lower leaves first when plants face stress.",
+    "symptoms": [
+      "Dark brown spots",
+      "Target-like rings",
+      "Yellow leaf halos",
+      "Lower leaf drop"
+    ],
+    "prevention": [
+      "Rotate potatoes out of the same bed yearly.",
+      "Plant certified clean seed tubers in drained soil.",
+      "Space rows widely so foliage dries after rain."
+    ],
+    "treatment": [
+      "Snip off badly spotted lower leaves in dry weather.",
+      "Discard removed blighted leaves away from your field.",
+      "Ask a local agronomist if upper leaves worsen."
+    ],
+    "care": [
+      "Water at soil level in early morning hours.",
+      "Keep plants well fed to prevent early aging."
+    ]
+  },
+  "Potato___Late_blight": {
+    "healthy": false,
+    "what_it_is": "Potato late blight is a fast-moving water mold favored by cool damp weather that destroys foliage and tubers quickly.",
+    "symptoms": [
+      "Water-soaked blotches",
+      "Dark brown patches",
+      "White underside mold",
+      "Blackened stems",
+      "Rotting tubers"
+    ],
+    "prevention": [
+      "Use certified blight-free seed potatoes every planting.",
+      "Destroy volunteer potato plants sprouting near fields.",
+      "Hill soil firmly over tubers to block spores."
+    ],
+    "treatment": [
+      "Remove and bag infected foliage immediately to stop spread.",
+      "Contact a local agronomist right away for field guidance.",
+      "Wait before digging tubers if tops are blighted."
+    ],
+    "care": [
+      "Avoid overhead watering during cool misty weather.",
+      "Check undersides of lower leaves daily in rain."
+    ]
+  },
+  "Potato___healthy": {
+    "healthy": true,
+    "what_it_is": "This potato leaf looks healthy with crisp green leaflets and no dark blight blotches or yellowing rings.",
+    "care": [
+      "Hill soil around stems and avoid soggy beds.",
+      "Scout leaf undersides weekly during damp cool weather."
+    ]
+  },
+  "Raspberry___healthy": {
+    "healthy": true,
+    "what_it_is": "This raspberry leaf looks healthy with clean serrated edges and no rust pustules, mildew, or leaf curl.",
+    "care": [
+      "Thin old fruited canes after harvest for airflow.",
+      "Water at the base and mulch roots lightly."
+    ]
+  },
+  "Soybean___healthy": {
+    "healthy": true,
+    "what_it_is": "This soybean leaf looks healthy with even green color and no fungal spots, mottling, or pest chew marks.",
+    "care": [
+      "Rotate soybean fields yearly and control competing weeds.",
+      "Scout lower and upper leaves during pod fill."
+    ]
+  },
+  "Squash___Powdery_mildew": {
+    "healthy": false,
+    "what_it_is": "Squash powdery mildew is an airborne fungus that coats crowded cucurbit leaves in warm dry or humid weather.",
+    "symptoms": [
+      "White chalky spots",
+      "Powdery leaf coating",
+      "Yellowing older leaves",
+      "Brittle dry leaves"
+    ],
+    "prevention": [
+      "Choose powdery-mildew resistant squash varieties when seeding.",
+      "Space squash hills widely for strong sun exposure.",
+      "Plant squash in open areas with good breeze."
+    ],
+    "treatment": [
+      "Trim off older leaves heavily coated with white powder.",
+      "Bag cut leaves cleanly instead of composting them.",
+      "Ask a local farm adviser about approved sprays."
+    ],
+    "care": [
+      "Water at the root zone in morning hours.",
+      "Keep weeds cleared around spreading squash vines."
+    ]
+  },
+  "Strawberry___Leaf_scorch": {
+    "healthy": false,
+    "what_it_is": "Strawberry leaf scorch is a fungal disease overwintering on old leaves that spreads by splashing water in spring.",
+    "symptoms": [
+      "Dark purple blotches",
+      "Merged red spots",
+      "Upward curled edges",
+      "Scorched dry leaves"
+    ],
+    "prevention": [
+      "Plant leaf-scorch resistant strawberry cultivars in sunny beds.",
+      "Space strawberry rows cleanly for faster leaf drying.",
+      "Clear old leaves from beds right after harvest."
+    ],
+    "treatment": [
+      "Trim and discard heavily scorched leaves when dry.",
+      "Avoid walking or picking through wet strawberry beds.",
+      "Ask a local berry specialist if crowns weaken."
+    ],
+    "care": [
+      "Use drip or base watering under straw mulch.",
+      "Keep beds weeded to improve morning air movement."
+    ]
+  },
+  "Strawberry___healthy": {
+    "healthy": true,
+    "what_it_is": "This strawberry leaf looks healthy with bright green leaflets and no purple scorch blotches or mildew.",
+    "care": [
+      "Mulch berries cleanly with straw and water roots.",
+      "Remove dead runners and old leaves after harvest."
+    ]
+  },
+  "Tomato___Bacterial_spot": {
+    "healthy": false,
+    "what_it_is": "Tomato bacterial spot spreads on seeds, young transplants, and splashing rain during warm wet growing conditions.",
+    "symptoms": [
+      "Small dark spots",
+      "Water-soaked lesions",
+      "Yellow leaf halos",
+      "Torn leaf centers",
+      "Scabby fruit spots"
+    ],
+    "prevention": [
+      "Start with certified clean tomato seeds or transplants.",
+      "Rotate beds away from tomatoes and bell peppers.",
+      "Mulch soil deeply to block rain splash upward."
+    ],
+    "treatment": [
+      "Pinch off badly spotted lower leaves while dry.",
+      "Remove severely stunted infected seedlings from the bed.",
+      "Ask a local extension adviser before spraying copper."
+    ],
+    "care": [
+      "Water only at the soil line in mornings.",
+      "Sanitize stakes and cages cleanly between growing seasons."
+    ]
+  },
+  "Tomato___Early_blight": {
+    "healthy": false,
+    "what_it_is": "Tomato early blight is a common fungal disease living in soil debris that splashes onto lower leaves during watering.",
+    "symptoms": [
+      "Dark brown spots",
+      "Target-like rings",
+      "Yellow leaf halos",
+      "Lower leaf drop"
+    ],
+    "prevention": [
+      "Rotate tomatoes to fresh soil beds each season.",
+      "Mulch beneath stems to stop rain soil splash.",
+      "Stake and prune plants for steady air flow."
+    ],
+    "treatment": [
+      "Prune spotted lower leaves carefully in dry weather.",
+      "Discard infected leaves away from garden compost piles.",
+      "Ask an agronomist if spots climb upper stems."
+    ],
+    "care": [
+      "Water evenly at roots every morning without splashing.",
+      "Avoid wetting tomato foliage late in the evening."
+    ],
+    "urdu": {
+      "what_it_is": "ٹماٹر کا ابتدائی جھلساؤ ایک عام پھپھوندی کی بیماری ہے۔ یہ مٹی میں پڑے پودوں کے کچرے سے پانی کے چھینٹوں کے ذریعے نچلے پتوں تک پھیلتی ہے۔",
+      "symptoms": [
+        "گہرے بھورے دھبے",
+        "نشانے جیسے گول حلقے",
+        "دھبوں کے گرد پیلا پن",
+        "نچلے پتوں کا گرنا"
+      ],
+      "prevention": [
+        "ہر موسم میں ٹماٹر نئی جگہ یا نئی کیاری میں لگائیں۔",
+        "بارش کے چھینٹے روکنے کے لیے تنوں کے نیچے ملچ بچھائیں۔",
+        "ہوا کی آمدورفت کے لیے پودوں کو سہارا دے کر تراشیں۔"
+      ],
+      "treatment": [
+        "خشک موسم میں دھبے والے نچلے پتے احتیاط سے کاٹیں۔",
+        "بیمار پتے باغ سے دور ٹھکانے لگائیں۔",
+        "اگر دھبے اوپر چڑھیں تو زرعی ماہر سے پوچھیں۔"
+      ],
+      "care": [
+        "ہر صبح بغیر چھینٹے اڑائے جڑوں میں برابر پانی دیں۔",
+        "شام دیر سے ٹماٹر کے پتوں کو گیلا نہ کریں۔"
+      ]
+    }
+  },
+  "Tomato___Late_blight": {
+    "healthy": false,
+    "what_it_is": "Tomato late blight is an aggressive water mold favored by cool wet weather that kills leaves and fruit rapidly.",
+    "symptoms": [
+      "Dark wet blotches",
+      "Pale green borders",
+      "White underside fuzz",
+      "Black stem lesions",
+      "Firm brown fruit"
+    ],
+    "prevention": [
+      "Space tomato plants widely for fast morning drying.",
+      "Choose late-blight resistant tomato varieties when planting.",
+      "Pull nearby volunteer potatoes and nightshade weeds."
+    ],
+    "treatment": [
+      "Pull and bag infected plants immediately to spare neighbors.",
+      "Never put blighted tomato vines into compost piles.",
+      "Contact a local agronomist right away for guidance."
+    ],
+    "care": [
+      "Water at ground level only during morning hours.",
+      "Scout undersides of tomato leaves daily in rain."
+    ]
+  },
+  "Tomato___Leaf_Mold": {
+    "healthy": false,
+    "what_it_is": "Tomato leaf mold is a humidity-loving fungus common inside greenhouses, high tunnels, and sheltered humid garden beds.",
+    "symptoms": [
+      "Pale yellow patches",
+      "Olive-green underside mold",
+      "Velvety leaf fuzz",
+      "Curled dying leaves"
+    ],
+    "prevention": [
+      "Vent greenhouses and tunnels daily to lower humidity.",
+      "Space plants widely and prune lower side suckers.",
+      "Select leaf-mold resistant greenhouse tomato varieties."
+    ],
+    "treatment": [
+      "Remove heavily molded lower leaves when air dries.",
+      "Bag removed foliage before carrying through the tunnel.",
+      "Ask a local greenhouse adviser if mold persists."
+    ],
+    "care": [
+      "Water early in the day at soil level.",
+      "Open vents before cool evening condensation forms inside."
+    ]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "healthy": false,
+    "what_it_is": "Septoria leaf spot is a fungus surviving on old tomato debris that moves upward from lower leaves in rain splash.",
+    "symptoms": [
+      "Small round spots",
+      "Pale gray centers",
+      "Dark spot borders",
+      "Yellow lower leaves",
+      "Rapid leaf drop"
+    ],
+    "prevention": [
+      "Mulch beds with straw to block soil splash.",
+      "Stake tomatoes upright and rotate beds every year.",
+      "Wash and disinfect stakes and cages after harvest."
+    ],
+    "treatment": [
+      "Remove spotted lower leaves cleanly during dry weather.",
+      "Keep hands and shears clean between tomato plants.",
+      "Ask a local adviser if upper leaves spot."
+    ],
+    "care": [
+      "Water gently at the base instead of overhead.",
+      "Clear weeds around stems so air moves freely."
+    ]
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "healthy": false,
+    "what_it_is": "Two-spotted spider mites are tiny sap-feeding pests that multiply rapidly on tomato leaves in hot, dry, dusty weather.",
+    "symptoms": [
+      "Fine yellow stippling",
+      "Bronzed dry leaves",
+      "Fine underside webbing",
+      "Curled stressed leaflets"
+    ],
+    "prevention": [
+      "Keep tomato plants steadily watered during hot spells.",
+      "Reduce blowing road dust near garden beds.",
+      "Avoid broad sprays that kill helpful predatory mites."
+    ],
+    "treatment": [
+      "Rinse leaf undersides gently with clean water spray.",
+      "Remove and bag heavily webbed infested tomato leaves.",
+      "Ask a local adviser if webbing spreads rapidly."
+    ],
+    "care": [
+      "Check undersides of stressed leaves with a magnifier.",
+      "Mulch roots to keep soil cool and moist."
+    ]
+  },
+  "Tomato___Target_Spot": {
+    "healthy": false,
+    "what_it_is": "Tomato target spot is a warm-climate fungus that thrives in dense humid foliage and spots leaves and fruit.",
+    "symptoms": [
+      "Small brown spots",
+      "Ringed target lesions",
+      "Light brown centers",
+      "Yellowing lower foliage"
+    ],
+    "prevention": [
+      "Prune dense lower shoots to open canopy airflow.",
+      "Stake tomatoes cleanly and rotate away from tomatoes.",
+      "Clear old tomato crop residue after harvest."
+    ],
+    "treatment": [
+      "Pick off badly spotted lower leaves when dry.",
+      "Dispose of infected leaves away from healthy beds.",
+      "Ask a local agronomist if fruit spots appear."
+    ],
+    "care": [
+      "Water at the root zone in morning hours.",
+      "Keep beds clear of fallen rotting plant debris."
+    ]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "healthy": false,
+    "what_it_is": "Tomato yellow leaf curl is a viral disease spread by silverleaf whiteflies that stunts growth and cuts fruit yield.",
+    "symptoms": [
+      "Upward curled leaves",
+      "Yellow leaf margins",
+      "Small cupped foliage",
+      "Bushy stunted tops",
+      "Dropped blossoms"
+    ],
+    "prevention": [
+      "Plant virus-tolerant tomato varieties in whitefly seasons.",
+      "Use fine insect mesh over young seedling trays.",
+      "Control weeds around beds that harbor whiteflies."
+    ],
+    "treatment": [
+      "No spray cures plants already infected with virus.",
+      "Uproot and bag infected plants early to protect others.",
+      "Ask a local adviser about managing field whiteflies."
+    ],
+    "care": [
+      "Inspect leaf undersides regularly for tiny whiteflies.",
+      "Clear old tomato plants right after final harvest."
+    ]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "healthy": false,
+    "what_it_is": "Tomato mosaic virus is a persistent plant virus spread easily by hands, tools, contaminated seeds, and plant contact.",
+    "symptoms": [
+      "Mottled light-dark green",
+      "Narrow fern-like leaves",
+      "Twisted leaf tips",
+      "Uneven fruit color"
+    ],
+    "prevention": [
+      "Buy certified virus-tested tomato seeds and transplants.",
+      "Wash hands with soap before handling tomato plants.",
+      "Disinfect pruning tools often between tomato rows."
+    ],
+    "treatment": [
+      "No chemical treatment cures virus-infected tomato plants.",
+      "Uproot and discard infected plants away from compost.",
+      "Wash tools and hands before touching healthy beds."
+    ],
+    "care": [
+      "Avoid using tobacco products near tomato seedlings.",
+      "Isolate suspect plants before pruning healthy neighboring rows."
+    ]
+  },
+  "Tomato___healthy": {
+    "healthy": true,
+    "what_it_is": "This tomato leaf looks healthy with normal green leaflets and no blight rings, mold, or viral curling.",
+    "care": [
+      "Mulch soil cleanly and stake stems for airflow.",
+      "Water evenly at the plant base each morning."
+    ],
+    "urdu": {
+      "what_it_is": "ٹماٹر کا یہ پتا صحت مند دکھائی دیتا ہے۔ اس پر جھلساؤ کے حلقے، پھپھوندی یا وائرس سے مڑنے کے نشان نہیں ہیں۔",
+      "care": [
+        "مٹی پر صاف ملچ ڈالیں اور ہوا کے لیے تنوں کو سہارا دیں۔",
+        "ہر صبح پودے کی جڑ کے پاس برابر پانی دیں۔"
+      ]
+    }
+  }
+}
